@@ -1,0 +1,11 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.private/
+
+# OS & temp
+.DS_Store
+*.log
+__pycache__/
+.scratchpad/
