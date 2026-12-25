@@ -6,9 +6,14 @@ Checks what is already installed, skips duplicates, installs the missing dev/QA/
 
 ## Demo Video (30s)
 
-https://github.com/christpor/por-anti-setup/raw/main/assets/por-anti-setup-reel.mp4
+**Clean White 16:9 YouTube Version (`1280×720`, English + Khmer):**
 
-- **Watch / Download:** [por-anti-setup-reel.mp4](assets/por-anti-setup-reel.mp4) (`720×1280`, 30 fps, H.264, 1.4 MB, English + Khmer headlines)
+https://github.com/christpor/por-anti-setup/raw/main/assets/por-anti-setup-youtube.mp4
+
+- **Watch / Download (16:9 YouTube, White):** [por-anti-setup-youtube.mp4](assets/por-anti-setup-youtube.mp4)
+- **Watch / Download (9:16 Vertical Reel, Dark):** [por-anti-setup-reel.mp4](assets/por-anti-setup-reel.mp4)
+
+![por-anti-setup 16:9 white-background preview](assets/por-anti-setup-youtube-preview.png)
 
 ## Measured Remote VM Specs (Google Antigravity)
 
