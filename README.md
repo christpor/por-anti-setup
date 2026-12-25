@@ -4,6 +4,12 @@ One-command audit and bootstrap script for **Google Antigravity Remote Agent VMs
 
 Checks what is already installed, skips duplicates, installs the missing dev/QA/media/cloud CLIs safely into user-space, and prints a clean verification report. Zero logins, zero hardcoded secrets, zero personal repo dependencies.
 
+## Demo Video (30s)
+
+https://github.com/christpor/por-anti-setup/raw/main/assets/por-anti-setup-reel.mp4
+
+- **Watch / Download:** [por-anti-setup-reel.mp4](assets/por-anti-setup-reel.mp4) (`720×1280`, 30 fps, H.264, 1.4 MB, English + Khmer headlines)
+
 ## Measured Remote VM Specs (Google Antigravity)
 
 Actual specs measured on a live Antigravity Remote Agent VM (Dec 2026):
